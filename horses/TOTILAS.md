@@ -22,14 +22,15 @@ no movement performed merely for display
 
 ## Performance study to build
 
-The future movement study will read the complete test before extracting any
-loop:
+The future performance study will read the complete test before extracting any
+loop.  Its index will keep gaits and variations, dressage movements, figures,
+transitions, collection and cadence distinct:
 
 - entry and first establishment of rhythm;
 - piaffe;
 - pirouette;
 - passage;
-- transitions among them;
+- transitions and arena geometry around them;
 - recovery and final return.
 
 GIFs will be created only from media whose reuse terms permit derivative clips,

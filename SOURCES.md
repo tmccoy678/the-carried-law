@@ -6,14 +6,23 @@
   Project Gutenberg. https://www.gutenberg.org/ebooks/1176
 - Xenophon. *On Horsemanship*, Chapter 11 translation view.
   Falsafa. https://falsafa.ai/works/xenophon-on-the-art-of-horsemanship-9c7615/11/translation/
+- Fédération Equestre Internationale. *FEI Dressage Rules*, clean 2025
+  edition, updated June 18, 2025.
+  https://inside.fei.org/sites/default/files/FEI_Dressage_Rules_2025_Clean_Version_Updated_18_June_2025.pdf
+- Fédération Equestre Internationale. *FEI Dressage Judging Manual*, effective
+  January 1, 2024.
+  https://inside.fei.org/sites/default/files/FEI%20Dressage%20Judging%20Manual%20-%20Effective%201%20January%202024_0.pdf
+- United States Dressage Federation. *Glossary of Judging Terms*.
+  https://www.usdf.org/edudocs/competition/2011_glossary_of_judging_terms.pdf
+- United States Dressage Federation / United States Equestrian Federation.
+  2023 dressage tests index, effective December 1, 2022 through November 30,
+  2026. https://www.usdf.org/downloads/forms/index.asp?TypePass=Tests
 
 ## Pending official pin
 
-- current FEI Dressage Rules and official test sheets for international
-  movement definitions, directives, coefficients and scoring language;
-- current USDF official glossary, training-scale and test materials for the
-  American technical vocabulary of rhythm, relaxation, connection, impulsion,
-  straightness, collection and self-carriage;
+- official FEI Grand Prix and Grand Prix Freestyle test sheets for precise
+  movement directives and coefficients;
+- current USDF training-scale teaching material beyond the glossary;
 - official Olympic/FEI result and performance records for the chosen tests;
 - 2009 FEI European Dressage Championships, Windsor: Totilas and Edward Gal,
   Grand Prix Freestyle official result sheet.
@@ -25,7 +34,7 @@
 No pending source supports a committed media derivative until its reuse terms
 are entered in [`MEDIA-PROVENANCE.md`](MEDIA-PROVENANCE.md).
 
-The official movement documents will be read before expanding
-[`The movements`](chapters/03-THE-MOVEMENTS.md).  Their definitions will remain
-distinguishable from our authored compact memories.
+Official definitions remain distinguishable from our authored compact
+memories throughout [`The movements`](chapters/03-THE-MOVEMENTS.md) and
+[`Judging and scoring`](chapters/04-JUDGING-AND-SCORING.md).
 

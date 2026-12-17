@@ -1,60 +1,155 @@
-# The movements
+# The dressage body
 
-The named movements are not decorative labels.  Each asks the horse to carry
-power, balance, time, and direction in a distinct way.
+Dressage has several overlapping vocabularies that should not be collapsed.
+The USDF glossary distinguishes them cleanly:
 
-This first chapter is authored orientation.  Its technical expansion will use
-the current FEI Dressage Rules and tests together with official USDF movement
-and training-scale language; our compact memories will be labelled separately
-from those governing definitions.
+```text
+gait or pace       how the legs organize locomotion
+pace variation     collected, working, medium, extended, free or lengthened work
+dressage movement  a named gymnastic element
+figure             a geometric line in the arena
+transition         a change between gaits, variations, movements or halt
+combination        elements connected directly
+pattern            the geometry formed by elements across the arena
+test movement      one numbered scoreable section of a test
+```
 
-## Collection
+The FEI sometimes uses *pace* where American terminology uses *gait*, and
+*variation* for the named forms within that gait. This book identifies the
+source vocabulary when the distinction matters.
 
-Collection gathers available energy into a body capable of changing demand
-without falling apart.  It is preparation with continued life inside it.
+## Gaits and variations
 
-## Piaffe
+The three dressage gaits are walk, trot and canter. Their purity begins with
+the sequence and timing of footfalls and phases; tempo is the rate at which
+that rhythm repeats.
 
-Piaffe collects power without losing rhythm or the intention to move.  The
-horse appears nearly in place, but the movement must remain alive, diagonal,
-balanced, and available to leave.
+Within the gaits, the horse may be asked for different variations:
+
+- walk: collected, medium, extended and free;
+- trot and canter: collected, working, lengthened strides, medium and extended.
+
+The variation is not simply faster or slower. Stride length, frame, balance,
+suspension, engagement and freedom change while the gait's essential rhythm
+remains recognizable.
+
+## Dressage movements
+
+The USDF judging glossary's dressage-movement list is:
+
+- leg-yield;
+- rein-back;
+- shoulder-in;
+- travers;
+- renvers;
+- turn on the haunches;
+- half-pass in trot or canter;
+- flying change or changes;
+- pirouette in walk or canter;
+- piaffe; and
+- passage.
+
+A dressage movement is not the same thing as a figure, pattern, transition or
+combination. A half-pass may be ridden on a diagonal; the diagonal is geometry,
+while the half-pass is what the horse does across it.
+
+### Lateral and turning work
+
+Leg-yield develops response to the sideways aid without the bend required by
+the more collected lateral movements. Shoulder-in, travers and renvers place
+the horse's shoulders and quarters in different relations to the line of
+travel. Half-pass combines forward and sideways travel with bend in the
+direction of movement. Turn on the haunches and pirouette organize turning
+around a reduced, living base of support rather than a planted pivot.
+
+### Rein-back and changes
+
+Rein-back is a backward diagonal movement, not a dragged retreat. Flying
+changes reorganize the canter lead in the moment of suspension; sequences of
+changes ask the horse to repeat that reorganization at declared intervals
+without losing straightness, rhythm or balance.
+
+### Piaffe
+
+Piaffe collects power without losing diagonal rhythm or the intention to move.
+The horse appears nearly in place, but the movement remains alive and available
+to leave.
 
 Our compact memory:
 
 > Gather exact consequences without losing the living body.
 
-## Pirouette
+### Pirouette
 
-Pirouette changes direction and frame around a preserved center.  The body
-turns; the organizing relation remains.
+Pirouette changes direction around a preserved center. The body turns through
+a sequence of canter strides or the walk movement; the inside hind leg must not
+become a stuck pivot.
 
 Our compact memory:
 
 > Change frame while preserving what must stay exact.
 
-## Passage
+### Passage
 
-Passage advances in an elevated, suspended, carried rhythm.  It is not delay
-for its own sake.  Energy continues through the body and across the ground.
+Passage advances in an elevated, suspended and cadenced trot. It is not delay
+for its own sake: energy continues through the body and across the ground.
 
 Our compact memory:
 
 > Advance economically in a state the body can carry.
 
-## Cadence
+## Figures and arena geometry
 
-Cadence is not simply slowness or metronomic repetition.  It is the legible
-temporal organization of the gait: the movement appropriate to the present
-body, expressed with enough regularity that preparation and return can be read.
+![Authored plate showing a dressage arena, circle, serpentine, diagonal and half-pass line](../media/plates/arena-geometry.svg)
+
+*One arena, four readings. The plate is illustrative rather than an official
+test sheet; it keeps figure, pattern, line and movement visibly distinct.*
+
+The arena is a coordinate system made alive by the horse. Centerlines,
+quarterlines, long and short diagonals, circles, voltes, serpentines, loops,
+corners and changes of rein specify where the body travels. The geometry does
+not replace the quality of going. The same circle may reveal or disrupt rhythm,
+bend, straightness, impulsion, balance and contact.
+
+A **pattern** is the geometric design produced when movements, figures and
+transitions are arranged through the arena. In Freestyle, choreography gives
+that arrangement balance, coherence, creativity, difficulty and relation to
+music.
+
+## Collection and cadence
+
+Collection and cadence belong across the body rather than inside one official
+movement list.
+
+Collection changes how the horse bears and redirects force: greater engagement
+and articulation behind, greater freedom of the forehand, shorter and more
+elevated strides, and continued forward intention. Different gaits and
+movements require different degrees and expressions of collection.
+
+Cadence is the legible temporal organization of the gait—the emphasized rhythm
+and regularity through which preparation, suspension and return can be read.
+It is not simply slowness or hovering.
 
 Our compact memory:
 
 > Let the present body select and sustain its lawful movement.
 
-## The transition
+## Transitions: where the law becomes visible
 
-Transitions are where the law becomes visible.  The horse must leave one
-movement without discarding its organization and enter another without being
-rebuilt from nothing.  The transition tells us whether the movements belonged
-to one body.
+The horse must leave one demand without discarding its organization and enter
+another without being rebuilt from nothing. A transition may itself receive a
+mark. Even when it does not, it changes how the movements around it can be
+read.
+
+The transition tells us whether many movements belonged to one body.
+
+## Governing sources
+
+- FEI Dressage Rules, clean 2025 edition, updated June 18, 2025;
+- FEI Dressage Judging Manual, effective January 1, 2024;
+- USDF Glossary of Judging Terms; and
+- USDF/USEF 2023 tests, effective through November 30, 2026.
+
+The definitions above are paraphrased. Our compact memories are authored
+translations and are labelled as such.
 

@@ -27,9 +27,10 @@ center.
 - [Dressage and self-carriage](chapters/01-DRESSAGE-AND-SELF-CARRIAGE.md)
 - [Xenophon and willing brilliance](chapters/02-XENOPHON-AND-WILLING-BRILLIANCE.md)
 - [The movements](chapters/03-THE-MOVEMENTS.md)
+- [Judging and scoring](chapters/04-JUDGING-AND-SCORING.md)
 - [Totilas](horses/TOTILAS.md)
 - [Valegro](horses/VALEGRO.md)
-- [The mathematical translation](chapters/04-THE-MATHEMATICAL-TRANSLATION.md)
+- [The mathematical translation](chapters/05-THE-MATHEMATICAL-TRANSLATION.md)
 - [Media and provenance](MEDIA-PROVENANCE.md)
 - [Source ledger](SOURCES.md)
 

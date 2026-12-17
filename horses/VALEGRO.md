@@ -24,8 +24,8 @@ another rider may reproduce the test
 
 The exact world-record performance and score will be pinned from official
 records before prose or media extraction.  The study will follow the whole test
-and then index collection, piaffe, pirouette, passage, cadence, transitions,
-and return.
+and then index gaits and variations, dressage movements, figures, transitions,
+collection, cadence and return as distinct layers.
 
 GIFs follow the same rule as Totilas: lawful derivative source or a link/embed
 instead of a copied clip.

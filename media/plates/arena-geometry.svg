@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200">
+  <defs>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#315b72"/>
+    </marker>
+    <marker id="arrowRose" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#945b62"/>
+    </marker>
+    <style>
+      .paper { fill:#f3ead5; }
+      .ink { stroke:#252b2b; fill:none; }
+      .letter { font: 24px Georgia, serif; fill:#252b2b; text-anchor:middle; dominant-baseline:middle; }
+      .title { font: 40px Georgia, serif; fill:#252b2b; }
+      .subtitle { font: italic 22px Georgia, serif; fill:#5b5a52; }
+      .label { font: 21px Georgia, serif; fill:#252b2b; }
+      .small { font: 18px Georgia, serif; fill:#5b5a52; }
+    </style>
+  </defs>
+
+  <rect class="paper" width="1000" height="1200"/>
+  <text x="70" y="72" class="title">Arena geometry, carried by the horse</text>
+  <text x="72" y="108" class="subtitle">figure · pattern · movement · transition</text>
+
+  <!-- 20 × 60 m arena -->
+  <rect x="170" y="170" width="360" height="900" rx="3" fill="#faf5e8" stroke="#252b2b" stroke-width="4"/>
+  <line x1="350" y1="170" x2="350" y2="1070" stroke="#9d998c" stroke-width="2" stroke-dasharray="8 9"/>
+
+  <!-- arena letters -->
+  <text x="350" y="1120" class="letter">A</text>
+  <text x="350" y="138" class="letter">C</text>
+  <text x="145" y="980" class="letter">K</text><text x="555" y="980" class="letter">F</text>
+  <text x="145" y="800" class="letter">V</text><text x="555" y="800" class="letter">P</text>
+  <text x="145" y="620" class="letter">E</text><text x="555" y="620" class="letter">B</text>
+  <text x="145" y="440" class="letter">S</text><text x="555" y="440" class="letter">R</text>
+  <text x="145" y="260" class="letter">H</text><text x="555" y="260" class="letter">M</text>
+  <text x="350" y="980" class="letter">D</text>
+  <text x="350" y="800" class="letter">L</text>
+  <text x="350" y="620" class="letter">X</text>
+  <text x="350" y="440" class="letter">I</text>
+  <text x="350" y="260" class="letter">G</text>
+
+  <!-- 20 m circle -->
+  <circle cx="350" cy="620" r="180" fill="none" stroke="#5f7d68" stroke-width="8" opacity="0.9"/>
+
+  <!-- diagonal figure H-F -->
+  <line x1="170" y1="260" x2="530" y2="980" stroke="#315b72" stroke-width="7" stroke-dasharray="16 10" marker-end="url(#arrowBlue)"/>
+
+  <!-- three-loop serpentine -->
+  <path d="M350 1070 C170 980,170 860,350 770 C530 680,530 560,350 470 C170 380,170 260,350 170"
+        fill="none" stroke="#c28b3c" stroke-width="9" opacity="0.92"/>
+
+  <!-- illustrative half-pass line -->
+  <path d="M190 905 L465 725" fill="none" stroke="#945b62" stroke-width="9" marker-end="url(#arrowRose)"/>
+  <g stroke="#945b62" stroke-width="3" opacity="0.8">
+    <line x1="238" y1="884" x2="220" y2="848"/><line x1="292" y1="848" x2="274" y2="812"/>
+    <line x1="346" y1="813" x2="328" y2="777"/><line x1="400" y1="777" x2="382" y2="741"/>
+  </g>
+
+  <!-- legend -->
+  <text x="625" y="220" class="label">20 m circle</text>
+  <line x1="625" y1="242" x2="700" y2="242" stroke="#5f7d68" stroke-width="8"/>
+  <text x="625" y="278" class="small">figure</text>
+
+  <text x="625" y="360" class="label">three-loop serpentine</text>
+  <line x1="625" y1="382" x2="700" y2="382" stroke="#c28b3c" stroke-width="9"/>
+  <text x="625" y="418" class="small">pattern of figures and transitions</text>
+
+  <text x="625" y="500" class="label">H–F diagonal</text>
+  <line x1="625" y1="522" x2="700" y2="522" stroke="#315b72" stroke-width="7" stroke-dasharray="14 8"/>
+  <text x="625" y="558" class="small">arena geometry</text>
+
+  <text x="625" y="640" class="label">half-pass line</text>
+  <line x1="625" y1="662" x2="700" y2="662" stroke="#945b62" stroke-width="9"/>
+  <text x="625" y="698" class="small">movement carried across a line</text>
+
+  <text x="625" y="810" class="label">The line specifies where.</text>
+  <text x="625" y="850" class="label">The movement specifies how.</text>
+  <text x="625" y="890" class="label">The transition reveals whether</text>
+  <text x="625" y="930" class="label">the whole remained carried.</text>
+
+  <text x="70" y="1160" class="small">Original plate for The Carried Law · illustrative, not an official test sheet</text>
+</svg>

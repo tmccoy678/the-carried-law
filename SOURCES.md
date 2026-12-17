@@ -26,10 +26,20 @@
 - official Olympic/FEI result and performance records for the chosen tests;
 - 2009 FEI European Dressage Championships, Windsor: Totilas and Edward Gal,
   Grand Prix Freestyle official result sheet.
+- 2009 Olympia, London: Totilas and Edward Gal, Grand Prix Freestyle official
+  result sheet for the 92.300% world record.
 - FEI horse history/biography for Totilas.
 - Valegro and Charlotte Dujardin: choose and pin the exact official
   record-setting test before naming its score or extracting movements.
 - Official or expressly reusable video source for each chosen performance.
+
+## View-only performance selected
+
+- Edward Gal and Moorlands Totilas, Olympia London, December 16, 2009,
+  92.300%: https://www.youtube.com/watch?v=vEvGcIVoHW4
+
+This link anchors the whole-test study. No derivative is admitted from it under
+the current media ledger.
 
 No pending source supports a committed media derivative until its reuse terms
 are entered in [`MEDIA-PROVENANCE.md`](MEDIA-PROVENANCE.md).

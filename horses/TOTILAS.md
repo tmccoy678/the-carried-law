@@ -3,12 +3,16 @@
 Totilas is the living research horse in our language: compact, black, electric,
 and capable of making an entire test feel like one body changing form.
 
-Taylor's chosen performance is the 2009 Windsor European Championship Grand
-Prix Freestyle with Edward Gal: **90.750%**, the first international dressage
-score above ninety percent.  All five judges' totals lay between 89.5 and 91.5.
-The test is remembered not as a bag of maximum movements but as a whole-form
-performance—the music, transitions, preparation, heat, and release moving
-together.
+Two 2009 Freestyles hold different places in the record. Windsor's European
+Championship Grand Prix Freestyle with Edward Gal scored **90.750%**, the first
+international dressage score above ninety percent; all five judges' totals lay
+between 89.5 and 91.5. Olympia in London on December 16 then scored
+**92.300%**, the later world record.
+
+Olympia is Taylor's chosen performance and the test this book will study. It is
+remembered not as a bag of maximum movements but as a whole-form
+performance—the haunting score, transitions, preparation, heat and release
+moving together.
 
 This is why Totilas names our living controller architecture.  The name does
 not certify mathematics.  It remembers the quality we require from the body:
@@ -39,6 +43,9 @@ or replaced by timestamped links/embeds when the original video is view-only.
 ## Sources to pin
 
 - official Windsor result sheet;
+- official Olympia 2009 result sheet;
 - FEI biography/history of Totilas;
-- official or rights-cleared performance video.
+- chosen view-only Olympia video:
+  https://www.youtube.com/watch?v=vEvGcIVoHW4
+- official or rights-cleared performance video for derivative movement clips.
 

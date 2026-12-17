@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this authored dressage study using the metadata below."
+title: "The Carried Law"
+type: book
+version: 0.1.0
+authors:
+  - family-names: Westfall-McCoy
+    given-names: Taylor
+  - name: Blu
+repository-code: "https://github.com/tmccoy678/the-carried-law"
+url: "https://github.com/tmccoy678/the-carried-law"
+license: Apache-2.0
+keywords:
+  - dressage
+  - self-carriage
+  - horsemanship
+  - Xenophon
+  - equestrian history
+  - movement
+  - Totilas
+  - Valegro
+

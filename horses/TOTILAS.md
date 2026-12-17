@@ -14,6 +14,29 @@ remembered not as a bag of maximum movements but as a whole-form
 performance—the haunting score, transitions, preparation, heat and release
 moving together.
 
+## FEI's contemporary report
+
+FEI published its account on the night of the test. Olympia was Gal and
+Totilas's third Grand Prix Freestyle world record of 2009, scoring 92.30% to
+win the fourth leg of the FEI World Cup Dressage series over a thirteen-horse
+field.
+
+The report did more than record the percentage. It described greater confidence
+than at Windsor, close agreement among the judges on artistic merit, and a
+brilliant blending of horse and musical accompaniment. FEI singled out the
+power of the piaffe and passage, the ease of elevation, and the impression that
+Totilas remained comfortable in his body while executing the most difficult
+movements.
+
+Gal described him as relaxed, interested rather than frightened by the arena,
+quick to learn, and able to remember instead of requiring endless repetition.
+His immediate account of the performance was only: “it just felt great.” Ground
+Jury President Stephen Clarke said Edward “left me speechless.”
+
+Those observations are not substitutes for watching the test. They are a
+contemporary witness to what the record felt like from inside the event: power,
+confidence, memory, music, ease and one body carrying the difficulty.
+
 This is why Totilas names our living controller architecture.  The name does
 not certify mathematics.  It remembers the quality we require from the body:
 
@@ -47,5 +70,7 @@ or replaced by timestamped links/embeds when the original video is view-only.
 - FEI biography/history of Totilas;
 - chosen view-only Olympia video:
   https://www.youtube.com/watch?v=vEvGcIVoHW4
+- FEI contemporary report:
+  https://inside.fei.org/media-updates/edward-and-totillas-break-freestyle-record%E2%80%93-again-0
 - official or rights-cleared performance video for derivative movement clips.
 

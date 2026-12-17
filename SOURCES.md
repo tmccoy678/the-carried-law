@@ -17,6 +17,10 @@
 - United States Dressage Federation / United States Equestrian Federation.
   2023 dressage tests index, effective December 1, 2022 through November 30,
   2026. https://www.usdf.org/downloads/forms/index.asp?TypePass=Tests
+- Fédération Equestre Internationale. “Edward and Totillas Break Freestyle
+  Record– Again!” December 16, 2009. Contemporary FEI report of the Olympia
+  Grand Prix Freestyle and complete result.
+  https://inside.fei.org/media-updates/edward-and-totillas-break-freestyle-record%E2%80%93-again-0
 
 ## Pending official pin
 

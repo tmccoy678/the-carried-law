@@ -28,6 +28,13 @@ The shared structure is self-carriage:
 - an exact result already carried need not be manufactured again;
 - the transition reveals whether many movements belong to one body.
 
+The transition also distinguishes a carried invariant from a forced surface.
+When representation changes, the next proof must begin in its new body while
+the governing relation remains alive. Familiar verbosity, exhaustive search,
+premature abstraction or a weakened claim may function like forward speed used
+to rescue uncertain balance: locally available, sometimes historically useful,
+but not the self-carried movement the present seam requires.
+
 This chapter may point outward to formal repositories.  Formal claims remain
 authoritative there.  This book preserves the carried law in language we love.
 

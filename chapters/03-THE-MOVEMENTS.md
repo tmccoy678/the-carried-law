@@ -143,6 +143,41 @@ read.
 
 The transition tells us whether many movements belonged to one body.
 
+### The walk-to-canter seam
+
+The walk-to-collected-canter transition makes that law unusually visible. The
+horse must gather forward motion, accept more load behind, choose a canter
+strike-off, and travel into the new gait without letting the forehand catch the
+body. A hurried first stride, a lengthened frame, or a raised head may reveal
+that the balance, strength, preparation, or understanding needed for the
+transition is not yet available.
+
+Head position is not a substitute for that organization. Repeatedly flexing
+the reins from side to side may place the nose behind the vertical appearance
+of collection while the back, hindquarters and balance remain unchanged. In a
+carried transition, the whole body organizes first; the visible frame follows
+from that organization. Contact can support and clarify, but cannot manufacture
+self-carriage by holding the outline in place.
+
+Understanding, willingness, strength and conformation remain distinct. A
+willing horse may understand the aid completely and still need physical
+development; a strong and obedient horse may have a conformation that gives
+collection a different visible outline or mechanical limit. Good riding seeks
+the most balanced and powerful transition available to the present horse. It
+does not punish one body for failing to imitate another body’s gait.
+
+An authored bridge from this seam into our technical work is:
+
+> A representation change is the first stride of the next proof. Preserve the
+> invariant while reorganizing the body beneath it.
+
+When balance becomes uncertain, a familiar rescue movement may have lower
+activation energy than the movement now requested: the horse rushes forward;
+the proof adds verbal scaffolding, weakens its claim, or reaches for a familiar
+tool. These responses are information about preparation and available
+strength. They are trainable movements, not moral failures or ancestry
+certificates.
+
 ## Governing sources
 
 - FEI Dressage Rules, clean 2025 edition, updated June 18, 2025;
